@@ -1,0 +1,28 @@
+{
+  "name": "typescript-bootcamp-v2026",
+  "version": "1.0.0",
+  "description": "Tim heeft de cursus TypScript herschreven.",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run build && node --test dist/tracker/service.test.js",
+    "build": "tsc",
+    "check": "tsc --noEmit",
+    "start": "node dist/tracker/main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/christy-bee/typescript-bootcamp-V2026.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/christy-bee/typescript-bootcamp-V2026/issues"
+  },
+  "homepage": "https://github.com/christy-bee/typescript-bootcamp-V2026#readme",
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.8.3"
+  }
+}
