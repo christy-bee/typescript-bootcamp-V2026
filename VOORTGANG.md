@@ -3,10 +3,10 @@
 - [X] Module 02 
 - [X] Module 03
 - [X] Module 04 
-- [ ] Module 05 
-- [ ] Module 06 
-- [ ] Module 07 
-- [ ] Module 08 
+- [X] Module 05 
+- [X] Module 06 
+- [X] Module 07 
+- [X] Module 08 
 - [ ] Module 09 
 - [ ] Module 10 
 - [ ] Module 11 
