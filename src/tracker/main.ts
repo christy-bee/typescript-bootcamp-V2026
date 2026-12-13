@@ -23,3 +23,12 @@ function zoekTaak(id: number): Taak | undefined {
 }
 console.log(zoekTaak(1)?.titel ?? "Niet gevonden");
 console.log(zoekTaak(99)?.titel ?? "Niet gevonden");
+
+function openTaken(): Taak[] {
+ return taken.filter(t => !t.klaar);
+}
+function verwijderTaak(id: number): Taak[] {
+ return taken.filter(t => t.id !== id);
+}
+console.table(openTaken());
+console.table(verwijderTaak(1));

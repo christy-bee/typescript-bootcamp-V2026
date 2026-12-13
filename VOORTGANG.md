@@ -8,7 +8,7 @@
 - [X] Module 07 
 - [X] Module 08 
 - [X] Module 09 
-- [ ] Module 10 
+- [X] Module 10 
 - [ ] Module 11 
 - [ ] Module 12 
 - [ ] Module 13 
