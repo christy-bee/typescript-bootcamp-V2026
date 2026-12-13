@@ -17,3 +17,9 @@ taken.push({ id: 2, titel: "CSS", klaar: true, prioriteit: "laag" });
 for (const t of taken) {
  console.log(t.id, t.titel, t.klaar);
 }
+
+function zoekTaak(id: number): Taak | undefined {
+ return taken.find(t => t.id === id);
+}
+console.log(zoekTaak(1)?.titel ?? "Niet gevonden");
+console.log(zoekTaak(99)?.titel ?? "Niet gevonden");
