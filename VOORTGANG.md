@@ -2,7 +2,7 @@
 - [X] Module 01
 - [X] Module 02 
 - [X] Module 03
-- [ ] Module 04 
+- [X] Module 04 
 - [ ] Module 05 
 - [ ] Module 06 
 - [ ] Module 07 
