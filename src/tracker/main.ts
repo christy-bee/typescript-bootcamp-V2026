@@ -10,3 +10,9 @@ console.table(taken);
 console.log(new TaakStatistiek().telOpen(taken));
 taken = verwijder(taken, 2);
 console.table(taken);
+
+try {
+ voegToe(taken, { titel: " ", prioriteit: "laag" });
+} catch (fout: unknown) {
+ console.log(fout instanceof Error ? fout.message : "Fout");
+}

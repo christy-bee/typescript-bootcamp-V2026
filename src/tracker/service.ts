@@ -1,8 +1,10 @@
 import type { Taak, NieuweTaak } from "./model.js";
 
 export function voegToe(taken: Taak[], nieuw: NieuweTaak): Taak[] {
+ if (!nieuw.titel.trim()) throw new Error("Titel is verplicht");
  const id = taken.reduce((max, t) => Math.max(max, t.id), 0) + 1;
- return [...taken, { ...nieuw, id, klaar: false }];
+ return [...taken, { ...nieuw, titel: nieuw.titel.trim(),
+  id, klaar: false }];
 }
 
 export function wijzigStatus(taken: Taak[], id: number,
