@@ -1,7 +1,7 @@
 # Mijn voortgang
 - [X] Module 01
-- [ ] Module 02 
-- [ ] Module 03
+- [X] Module 02 
+- [X] Module 03
 - [ ] Module 04 
 - [ ] Module 05 
 - [ ] Module 06 
