@@ -14,7 +14,7 @@
 - [X] Module 13 
 - [X] Module 14 
 - [X] Module 15 
-- [ ] Module 16 
+- [X] Module 16 
 - [ ] Module 17 
 - [ ] Module 18 
 - [ ] Module 19 
