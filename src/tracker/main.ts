@@ -14,3 +14,11 @@ const geldig = tekst !== "" &&
  Number.isInteger(minuten) && minuten > 0;
 console.log(`Minuten: ${minuten}`);
 console.log(`Geldig: ${geldig}`);
+
+if (geschatteMinuten <= 0) {
+ console.log("Ongeldig");
+} else if (geschatteMinuten <= 30) {
+ console.log("Korte taak");
+} else {
+ console.log("Lange taak");
+}
