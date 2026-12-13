@@ -32,3 +32,8 @@ function verwijderTaak(id: number): Taak[] {
 }
 console.table(openTaken());
 console.table(verwijderTaak(1));
+
+function eerste<T>(lijst: T[]): T | undefined {
+ return lijst[0];
+}
+console.log(eerste(taken)?.titel);
