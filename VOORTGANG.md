@@ -20,7 +20,7 @@
 - [X] Module 19 
 - [X] Module 20 
 - [X] Module 21 
-- [ ] Module 22 
+- [X] Module 22 
 
 Laatst gewerkt aan: 
 Volgende stap: 
