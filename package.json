@@ -23,6 +23,7 @@
   "homepage": "https://github.com/christy-bee/typescript-bootcamp-V2026#readme",
   "devDependencies": {
     "@types/node": "^22.20.7",
+    "http-server": "^14.1.1",
     "typescript": "^5.8.3"
   }
 }
