@@ -33,6 +33,8 @@ try {
    switch (keuze) {
     case "1":
      console.table(taken);
+     console.log("Open:", taken.filter(t => !t.klaar).length);
+     console.log("Afgerond:", taken.filter(t => t.klaar).length);
      break;
     case "2": {
      const titel = await rl.question("Titel: ");
